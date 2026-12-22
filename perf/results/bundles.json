@@ -1,0 +1,107 @@
+[
+  {
+    "version": "initial",
+    "chunkCount": 4,
+    "initialJs": {
+      "raw": 1067246,
+      "gzip": 330605
+    },
+    "totalJs": {
+      "raw": 1470886,
+      "gzip": 447733
+    },
+    "chunks": [
+      {
+        "file": "assets/index--X-e6tmP.js",
+        "name": "index",
+        "loadedAtStart": true,
+        "raw": 1067246,
+        "gzip": 330605
+      },
+      {
+        "file": "assets/html2canvas.esm-DXEQVQnt.js",
+        "name": "html2canvas.esm",
+        "loadedAtStart": false,
+        "raw": 201041,
+        "gzip": 47182
+      },
+      {
+        "file": "assets/index.es-D5_-p-lJ.js",
+        "name": "index.es",
+        "loadedAtStart": false,
+        "raw": 168869,
+        "gzip": 56877
+      },
+      {
+        "file": "assets/purify.es-C5D72I_B.js",
+        "name": "purify.es",
+        "loadedAtStart": false,
+        "raw": 33730,
+        "gzip": 13069
+      }
+    ]
+  },
+  {
+    "version": "optimized",
+    "chunkCount": 7,
+    "initialJs": {
+      "raw": 211916,
+      "gzip": 70249
+    },
+    "totalJs": {
+      "raw": 1483942,
+      "gzip": 452998
+    },
+    "chunks": [
+      {
+        "file": "assets/analytics-eUBp7t_e.js",
+        "name": "analytics",
+        "loadedAtStart": false,
+        "raw": 450635,
+        "gzip": 129477
+      },
+      {
+        "file": "assets/jspdf.es.min-DUIvvyHV.js",
+        "name": "jspdf.es.min",
+        "loadedAtStart": false,
+        "raw": 386264,
+        "gzip": 126077
+      },
+      {
+        "file": "assets/index-C65nHCQs.js",
+        "name": "index",
+        "loadedAtStart": true,
+        "raw": 211916,
+        "gzip": 70249
+      },
+      {
+        "file": "assets/html2canvas.esm-DXEQVQnt.js",
+        "name": "html2canvas.esm",
+        "loadedAtStart": false,
+        "raw": 201041,
+        "gzip": 47182
+      },
+      {
+        "file": "assets/index.es-D94Ig8F2.js",
+        "name": "index.es",
+        "loadedAtStart": false,
+        "raw": 168909,
+        "gzip": 56903
+      },
+      {
+        "file": "assets/purify.es-C5D72I_B.js",
+        "name": "purify.es",
+        "loadedAtStart": false,
+        "raw": 33730,
+        "gzip": 13069
+      },
+      {
+        "file": "assets/jspdf.plugin.autotable-CwUr-dqL.js",
+        "name": "jspdf.plugin.autotable",
+        "loadedAtStart": false,
+        "raw": 31447,
+        "gzip": 10041
+      }
+    ]
+  }
+]

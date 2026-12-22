@@ -1,0 +1,127 @@
+{
+  "preset": "mobile",
+  "runs": 3,
+  "date": "2026-12-22T16:43:39.920Z",
+  "versions": {
+    "initial": {
+      "median": {
+        "performanceScore": 70,
+        "fcpMs": 763.7592,
+        "lcpMs": 763.7592,
+        "tbtMs": 4540.5,
+        "speedIndexMs": 1959.9427990230788,
+        "cls": 0,
+        "interactiveMs": 5659.029600000001,
+        "domSize": 50083,
+        "unusedJsKb": 256.525390625,
+        "bootupMs": 1893.5879999999859,
+        "mainThreadMs": 6888.636000000455,
+        "transferKb": 326.9326171875
+      },
+      "runs": [
+        {
+          "performanceScore": 70,
+          "fcpMs": 754.4876999999999,
+          "lcpMs": 754.4876999999999,
+          "tbtMs": 3968.25615,
+          "speedIndexMs": 1944.368128000007,
+          "cls": 0,
+          "interactiveMs": 5026.69385,
+          "domSize": 50083,
+          "unusedJsKb": 256.525390625,
+          "bootupMs": 1824.4239999999834,
+          "mainThreadMs": 6113.436000000465,
+          "transferKb": 326.9326171875
+        },
+        {
+          "performanceScore": 70,
+          "fcpMs": 763.7592,
+          "lcpMs": 763.7592,
+          "tbtMs": 4540.5,
+          "speedIndexMs": 1959.9427990230788,
+          "cls": 0,
+          "interactiveMs": 5659.029600000001,
+          "domSize": 50083,
+          "unusedJsKb": 256.525390625,
+          "bootupMs": 1893.5879999999859,
+          "mainThreadMs": 6888.636000000455,
+          "transferKb": 326.9326171875
+        },
+        {
+          "performanceScore": 70,
+          "fcpMs": 770.7863,
+          "lcpMs": 770.7863,
+          "tbtMs": 6030.60685,
+          "speedIndexMs": 2766.8043894669227,
+          "cls": 0,
+          "interactiveMs": 7114.24315,
+          "domSize": 50083,
+          "unusedJsKb": 256.525390625,
+          "bootupMs": 3038.3239999999796,
+          "mainThreadMs": 9232.096000000143,
+          "transferKb": 326.9326171875
+        }
+      ]
+    },
+    "optimized": {
+      "median": {
+        "performanceScore": 100,
+        "fcpMs": 751.8086000000001,
+        "lcpMs": 751.8086000000001,
+        "tbtMs": 31.5,
+        "speedIndexMs": 797.0047920000221,
+        "cls": 0,
+        "interactiveMs": 1462.0586000000003,
+        "domSize": 282,
+        "unusedJsKb": 27.8271484375,
+        "bootupMs": 206.17999999999944,
+        "mainThreadMs": 619.5479999999994,
+        "transferKb": 71.9619140625
+      },
+      "runs": [
+        {
+          "performanceScore": 96,
+          "fcpMs": 761.8622,
+          "lcpMs": 761.8622,
+          "tbtMs": 225,
+          "speedIndexMs": 884.6249955899543,
+          "cls": 0,
+          "interactiveMs": 1568.8622,
+          "domSize": 282,
+          "unusedJsKb": 27.8271484375,
+          "bootupMs": 409.7560000000007,
+          "mainThreadMs": 1051.7999999999997,
+          "transferKb": 71.9619140625
+        },
+        {
+          "performanceScore": 100,
+          "fcpMs": 751.8086000000001,
+          "lcpMs": 751.8086000000001,
+          "tbtMs": 31.5,
+          "speedIndexMs": 797.0047920000221,
+          "cls": 0,
+          "interactiveMs": 1462.0586000000003,
+          "domSize": 282,
+          "unusedJsKb": 27.8271484375,
+          "bootupMs": 206.17999999999944,
+          "mainThreadMs": 619.5479999999994,
+          "transferKb": 71.9619140625
+        },
+        {
+          "performanceScore": 100,
+          "fcpMs": 753.9129,
+          "lcpMs": 753.9129,
+          "tbtMs": 42,
+          "speedIndexMs": 791.4894239999828,
+          "cls": 0,
+          "interactiveMs": 1369.8629,
+          "domSize": 282,
+          "unusedJsKb": 27.8271484375,
+          "bootupMs": 218.01999999999953,
+          "mainThreadMs": 671.8639999999996,
+          "transferKb": 71.9619140625
+        }
+      ]
+    }
+  }
+}

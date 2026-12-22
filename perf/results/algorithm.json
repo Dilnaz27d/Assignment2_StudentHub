@@ -1,0 +1,23 @@
+{
+  "initial": {
+    "medianMs": 227.15006200000016,
+    "firstFiveRanks": [
+      2332,
+      160,
+      3098,
+      2,
+      1769
+    ]
+  },
+  "optimized": {
+    "medianMs": 2.5332870000002004,
+    "firstFiveRanks": [
+      2332,
+      160,
+      3098,
+      2,
+      1769
+    ]
+  },
+  "sameRanks": true
+}

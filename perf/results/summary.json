@@ -1,0 +1,209 @@
+[
+  {
+    "group": "Загрузка",
+    "name": "JS, загружаемый при открытии (без сжатия)",
+    "unit": "КБ",
+    "before": 1042.232421875,
+    "after": 206.94921875,
+    "improvementPct": 80.1,
+    "digits": 1
+  },
+  {
+    "group": "Загрузка",
+    "name": "JS, загружаемый при открытии (gzip)",
+    "unit": "КБ",
+    "before": 322.8564453125,
+    "after": 68.6025390625,
+    "improvementPct": 78.8,
+    "digits": 1
+  },
+  {
+    "group": "Загрузка",
+    "name": "Lighthouse Performance (desktop)",
+    "unit": "баллы",
+    "before": 71,
+    "after": 100,
+    "improvementPct": 40.8,
+    "digits": 0
+  },
+  {
+    "group": "Загрузка",
+    "name": "Total Blocking Time (desktop)",
+    "unit": "мс",
+    "before": 1139.5,
+    "after": 0,
+    "improvementPct": 100,
+    "digits": 0
+  },
+  {
+    "group": "Загрузка",
+    "name": "Speed Index (desktop)",
+    "unit": "мс",
+    "before": 955.2576526666642,
+    "after": 275.75100405778045,
+    "improvementPct": 71.1,
+    "digits": 0
+  },
+  {
+    "group": "Загрузка",
+    "name": "Time to Interactive (desktop)",
+    "unit": "мс",
+    "before": 1566.249,
+    "after": 205.933,
+    "improvementPct": 86.9,
+    "digits": 0
+  },
+  {
+    "group": "Загрузка",
+    "name": "Работа главного потока (desktop)",
+    "unit": "мс",
+    "before": 2144.554999999876,
+    "after": 198.82200000000057,
+    "improvementPct": 90.7,
+    "digits": 0
+  },
+  {
+    "group": "Загрузка",
+    "name": "Неиспользуемый JS при загрузке (desktop)",
+    "unit": "КБ",
+    "before": 256.525390625,
+    "after": 27.8271484375,
+    "improvementPct": 89.2,
+    "digits": 1
+  },
+  {
+    "group": "Загрузка",
+    "name": "Lighthouse Performance (mobile)",
+    "unit": "баллы",
+    "before": 70,
+    "after": 100,
+    "improvementPct": 42.9,
+    "digits": 0
+  },
+  {
+    "group": "Загрузка",
+    "name": "Total Blocking Time (mobile)",
+    "unit": "мс",
+    "before": 4540.5,
+    "after": 31.5,
+    "improvementPct": 99.3,
+    "digits": 0
+  },
+  {
+    "group": "Загрузка",
+    "name": "Time to Interactive (mobile)",
+    "unit": "мс",
+    "before": 5659.029600000001,
+    "after": 1462.0586000000003,
+    "improvementPct": 74.2,
+    "digits": 0
+  },
+  {
+    "group": "Рендеринг",
+    "name": "Первый рендер таблицы (app-start → table-mounted)",
+    "unit": "мс",
+    "before": 1218.800000000003,
+    "after": 45.60000000000582,
+    "improvementPct": 96.3,
+    "digits": 0
+  },
+  {
+    "group": "Рендеринг",
+    "name": "DOM-узлов на странице",
+    "unit": "шт.",
+    "before": 50091,
+    "after": 290,
+    "improvementPct": 99.4,
+    "digits": 0
+  },
+  {
+    "group": "Рендеринг",
+    "name": "Рендеров StudentRow при загрузке",
+    "unit": "шт.",
+    "before": 5000,
+    "after": 18,
+    "improvementPct": 99.6,
+    "digits": 0
+  },
+  {
+    "group": "Рендеринг",
+    "name": "Память JS (heap) после загрузки",
+    "unit": "МБ",
+    "before": 19.57717514038086,
+    "after": 4.479072570800781,
+    "improvementPct": 77.1,
+    "digits": 1
+  },
+  {
+    "group": "Взаимодействие",
+    "name": "Клик по строке → кадр на экране",
+    "unit": "мс",
+    "before": 675.4000000000087,
+    "after": 5.80000000000291,
+    "improvementPct": 99.1,
+    "digits": 1
+  },
+  {
+    "group": "Взаимодействие",
+    "name": "Рендеров StudentRow при клике",
+    "unit": "шт.",
+    "before": 5000,
+    "after": 1,
+    "improvementPct": 100,
+    "digits": 0
+  },
+  {
+    "group": "Взаимодействие",
+    "name": "Ввод символа в поиск → кадр (среднее 3 нажатий)",
+    "unit": "мс",
+    "before": 513.299999999998,
+    "after": 10.533333333330424,
+    "improvementPct": 97.9,
+    "digits": 1
+  },
+  {
+    "group": "Взаимодействие",
+    "name": "Рендеров StudentRow на одно нажатие",
+    "unit": "шт.",
+    "before": 2039,
+    "after": 5.666666666666667,
+    "improvementPct": 99.7,
+    "digits": 0
+  },
+  {
+    "group": "Взаимодействие",
+    "name": "Сортировка по GPA → кадр",
+    "unit": "мс",
+    "before": 276.79999999998836,
+    "after": 13.39999999999418,
+    "improvementPct": 95.2,
+    "digits": 1
+  },
+  {
+    "group": "Взаимодействие",
+    "name": "Фильтр по факультету → кадр",
+    "unit": "мс",
+    "before": 321.1999999999971,
+    "after": 15,
+    "improvementPct": 95.3,
+    "digits": 1
+  },
+  {
+    "group": "Взаимодействие",
+    "name": "Переход на Analytics (до появления графиков)",
+    "unit": "мс",
+    "before": 247,
+    "after": 294,
+    "improvementPct": -19,
+    "digits": 0
+  },
+  {
+    "group": "Алгоритм",
+    "name": "Расчёт GPA и рейтинга 5 000 студентов",
+    "unit": "мс",
+    "before": 227.15006200000016,
+    "after": 2.5332870000002004,
+    "improvementPct": 98.9,
+    "digits": 1
+  }
+]

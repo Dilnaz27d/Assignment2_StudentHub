@@ -1,0 +1,18 @@
+{
+  "name": "studenthub-perf",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Скрипты замеров производительности: бандлы, Lighthouse, время взаимодействий",
+  "type": "module",
+  "scripts": {
+    "bundles": "node bundle-report.mjs",
+    "runtime": "node runtime.mjs",
+    "lighthouse": "node lighthouse.mjs",
+    "summary": "node summary.mjs",
+    "all": "npm run bundles && npm run runtime && npm run lighthouse && npm run summary"
+  },
+  "dependencies": {
+    "lighthouse": "13.9.1",
+    "playwright-core": "1.66.1"
+  }
+}
